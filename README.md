@@ -23,9 +23,9 @@
 <table>
 <tr>
 <td width="230" align="center" valign="top">
-<img src="./1000000196.jpg" alt="Portrait of Rayane against a royal blue backdrop" width="200">
+<img src="./1000000196_2.jpg" alt="Portrait of Rayane against a royal blue backdrop" width="200">
 <br><br>
-<img src="./1000000230.jpg" alt="Mr.RAYANE wordmark in royal blue" width="200">
+<img src="./1000000230_2.jpg" alt="Mr.RAYANE wordmark in royal blue" width="200">
 </td>
 <td valign="top">
 
@@ -60,8 +60,6 @@ I learn in public. That means breaking fundamentals down until I can explain the
   <img src="./stack-learning.svg" alt="Currently learning: PyTorch, TensorFlow, Scikit-learn, NumPy, Pandas, Jupyter, Hugging Face, LangChain, SQL, Git, GitHub, VS Code, Linux, Docker" width="100%">
 </picture>
 
-<sub><em>Mastery is anchored in Python today. The remaining AI, ML and MLOps stack is actively in progress and will evolve alongside future repositories.</em></sub>
-
 <br><br>
 
 <picture>
@@ -89,3 +87,4 @@ I learn in public. That means breaking fundamentals down until I can explain the
 </picture>
 
 </div>
+
